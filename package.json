@@ -1,0 +1,37 @@
+{
+  "name": "multi-agent-code-orchestrator",
+  "version": "1.0.0",
+  "description": "多智能体代码审查与架构治理编排平台 - Multi-Agent Code Review & Architecture Governance Orchestrator",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "example:review": "tsx examples/code-review-workflow.ts",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [
+    "multi-agent",
+    "ai",
+    "code-review",
+    "architecture",
+    "orchestration",
+    "llm",
+    "agent",
+    "collaboration",
+    "reasoning"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0",
+    "tsx": "^4.19.0",
+    "vitest": "^3.0.0"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0"
+  }
+}
